@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Arc Mini Game</title>
+<style>
+ body {
+   background:#0A0F2C;
+   color:white;
+   font-family:Arial, sans-serif;
+   text-align:center;
+   padding:40px;
+ }
+ .card {
+   background:#11163A;
+   padding:30px;
+   border-radius:12px;
+   width:340px;
+   margin:auto;
+   box-shadow:0 0 20px rgba(0,0,0,0.3);
+ }
+ button {
+   padding:12px 20px;
+   background:#3C47FF;
+   color:white;
+   border:none;
+   border-radius:8px;
+   cursor:pointer;
+   font-size:16px;
+ }
+ button:hover { background:#5963ff; }
+</style>
+</head>
+<body>
+<h1>Arc Unified USDC Mini‑Game</h1>
+<div class="card">
+  <p>Нажми кнопку и попытайся удвоить свои виртуальные USDC.</p>
+  <p id="result">Готов?</p>
+  <button onclick="play()">Играть</button>
+</div>
+<script>
+ function play(){
+   const win = Math.random() < 0.5;
+   document.getElementById('result').innerText = win
+     ? "Ты выиграл! +1 USDC 🎉"
+     : "Упс… потерял 1 USDC 💸";
+ }
+</script>
+</body>
+</html>
